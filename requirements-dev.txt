@@ -1,0 +1,31 @@
+# Include production requirements
+-r requirements.txt
+
+# Testing
+pytest
+pytest-django
+pytest-cov
+factory-boy
+faker
+
+# Linting & Code Quality
+black
+isort
+flake8
+flake8-django
+flake8-docstrings
+flake8-import-order
+mypy
+django-stubs
+djangorestframework-stubs
+
+# Security
+bandit
+safety
+
+# Pre-commit hooks
+pre-commit
+
+# Development utilities
+ipython
+django-silk
